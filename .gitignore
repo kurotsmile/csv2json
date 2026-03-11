@@ -1,0 +1,23 @@
+# macOS / Windows noise
+.DS_Store
+Thumbs.db
+
+# Firebase local cache and debug logs
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+
+# Local environment overrides
+.env
+.env.local
+.env.*.local
+
+# Editor and temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Optional dependency folders if tooling is added later
+node_modules/
